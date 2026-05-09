@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios - Mecánica de Fluidos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-nav">MF</div>
+            <div class="nav-links">
+                <a href="/dashboard" class="nav-link">Dashboard</a>
+                <a href="/exercises" class="nav-link active">Preguntas</a>
+                <a href="/" class="nav-link">Salir</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>Cuestionario - Mecánica de Fluidos</h1>
+            <p class="subtitle">Responde todas las preguntas cuidadosamente</p>
+        </div>
+
+        <div class="exercises-container">
+            <!-- SEMÁFORO / INDICADOR DE PROGRESO -->
+            <div class="progress-indicator">
+                <div class="traffic-light">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+                <p class="progress-text">6 de 8 correctas (75%)</p>
+            </div>
+
+            <!-- PREGUNTA 1 -->
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Pregunta 1</h3>
+                    <span class="question-number">1 de 8</span>
+                </div>
+                
+                <p class="question-text">
+                    <b>¿Cuál es la fórmula para calcular la presión hidrostática?</b>
+                </p>
+                
+                <div class="answers">
+                    <label class="answer-option">
+                        <input type="radio" name="q1" disabled>
+                        <span>A) p = ρgh</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q1" disabled>
+                        <span>B) p = F/A</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q1" disabled>
+                        <span>C) p = mv²</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q1" disabled>
+                        <span>D) p = ρv</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- PREGUNTA 2 -->
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Pregunta 2</h3>
+                    <span class="question-number">2 de 8</span>
+                </div>
+                
+                <p class="question-text">
+                    <b>Un número de Reynolds mayor a 4000 indica un flujo:</b>
+                </p>
+                
+                <div class="answers">
+                    <label class="answer-option">
+                        <input type="radio" name="q2" disabled>
+                        <span>A) Laminar</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q2" disabled>
+                        <span>B) Turbulento</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q2" disabled>
+                        <span>C) Transicional</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q2" disabled>
+                        <span>D) Estático</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- PREGUNTA 3 -->
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Pregunta 3</h3>
+                    <span class="question-number">3 de 8</span>
+                </div>
+                
+                <p class="question-text">
+                    <b>La ecuación de Bernoulli relaciona:</b>
+                </p>
+                
+                <div class="answers">
+                    <label class="answer-option">
+                        <input type="radio" name="q3" disabled>
+                        <span>A) Presión, velocidad y altura</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q3" disabled>
+                        <span>B) Masa y aceleración</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q3" disabled>
+                        <span>C) Densidad y viscosidad</span>
+                    </label>
+                    <label class="answer-option">
+                        <input type="radio" name="q3" disabled>
+                        <span>D) Caudal y diámetro</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- BOTONES DE ACCIÓN -->
+            <div class="action-buttons">
+                <button class="btn-secondary" disabled>← Anterior</button>
+                <button class="btn-primary">Siguiente →</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

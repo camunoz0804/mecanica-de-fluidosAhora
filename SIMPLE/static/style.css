@@ -1,0 +1,483 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-blue: #0052CC;
+    --light-blue: #E6F0FF;
+    --dark-blue: #003399;
+    --white: #FFFFFF;
+    --gray-light: #F5F5F5;
+    --gray-text: #666666;
+    --green: #27AE60;
+    --yellow: #F39C12;
+    --red: #E74C3C;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-blue);
+    color: var(--gray-text);
+    line-height: 1.6;
+}
+
+/* ==================== LOGIN PAGE ==================== */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+}
+
+.login-card {
+    background: var(--white);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 82, 204, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    background: var(--primary-blue);
+    border-radius: 50%;
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo h1 {
+    color: var(--white);
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.login-card h2 {
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: var(--gray-text);
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--light-blue);
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    background: var(--light-blue);
+}
+
+.login-form {
+    margin: 30px 0;
+}
+
+.btn-login {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.3s;
+    margin-top: 20px;
+}
+
+.btn-login:hover {
+    background: var(--dark-blue);
+}
+
+.footer-text {
+    color: var(--gray-text);
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* ==================== NAVBAR ==================== */
+.navbar {
+    background: var(--primary-blue);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-nav {
+    color: var(--white);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-link:hover {
+    opacity: 0.7;
+}
+
+.nav-link.active {
+    border-bottom: 3px solid var(--white);
+    padding-bottom: 5px;
+}
+
+/* ==================== CONTAINER & HEADER ==================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    color: var(--primary-blue);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.header .subtitle {
+    color: var(--gray-text);
+    font-size: 16px;
+}
+
+/* ==================== DASHBOARD ==================== */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 82, 204, 0.1);
+    border-top: 5px solid var(--primary-blue);
+}
+
+.card h3 {
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card li {
+    color: var(--gray-text);
+    margin-bottom: 15px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.card li:before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--primary-blue);
+    font-weight: bold;
+}
+
+.progress-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.stat {
+    text-align: center;
+    padding: 20px;
+    background: var(--light-blue);
+    border-radius: 8px;
+}
+
+.stat .number {
+    font-size: 28px;
+    color: var(--primary-blue);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.stat .label {
+    font-size: 12px;
+    color: var(--gray-text);
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 30px;
+    background: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s;
+    margin-top: 20px;
+}
+
+.btn-primary:hover {
+    background: var(--dark-blue);
+}
+
+/* ==================== EXERCISES PAGE ==================== */
+.exercises-container {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 82, 204, 0.1);
+}
+
+.progress-indicator {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid var(--light-blue);
+}
+
+.traffic-light {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.light {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.light.red {
+    background: var(--red);
+}
+
+.light.yellow {
+    background: var(--yellow);
+}
+
+.light.green {
+    background: var(--green);
+}
+
+.progress-text {
+    color: var(--primary-blue);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ==================== QUESTION CARD ==================== */
+.question-card {
+    background: var(--light-blue);
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border-left: 5px solid var(--primary-blue);
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.question-header h3 {
+    color: var(--primary-blue);
+    font-size: 18px;
+}
+
+.question-number {
+    background: var(--primary-blue);
+    color: var(--white);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.question-text {
+    color: var(--gray-text);
+    margin-bottom: 25px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: var(--white);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.answer-option:hover {
+    border-color: var(--primary-blue);
+    background: var(--light-blue);
+}
+
+.answer-option input[type="radio"] {
+    margin-right: 15px;
+    cursor: pointer;
+    accent-color: var(--primary-blue);
+}
+
+.answer-option span {
+    color: var(--gray-text);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* ==================== ACTION BUTTONS ==================== */
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.btn-secondary {
+    flex: 1;
+    padding: 12px;
+    background: var(--gray-light);
+    color: var(--gray-text);
+    border: 2px solid var(--primary-blue);
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background: var(--primary-blue);
+    color: var(--white);
+}
+
+.btn-secondary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    flex: 1;
+    padding: 12px;
+    background: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--dark-blue);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+    .login-card {
+        padding: 40px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .exercises-container {
+        padding: 20px;
+    }
+
+    .question-card {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Mecánica de Fluidos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo">
+                <h1>MF</h1>
+            </div>
+            <h2>Mecánica de Fluidos</h2>
+            <p class="subtitle">Laboratorio Virtual</p>
+            
+            <form class="login-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Usuario" class="input-field">
+                </div>
+                
+                <div class="input-group">
+                    <input type="password" placeholder="Contraseña" class="input-field">
+                </div>
+                
+                <a href="/dashboard" class="btn-login">Ingresar</a>
+            </form>
+            
+            <p class="footer-text">Laboratorio Virtual UTB</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Mecánica de Fluidos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-nav">MF</div>
+            <div class="nav-links">
+                <a href="/dashboard" class="nav-link active">Dashboard</a>
+                <a href="/exercises" class="nav-link">Preguntas</a>
+                <a href="/" class="nav-link">Salir</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>Bienvenido, Usuario</h1>
+            <p class="subtitle">Laboratorio Virtual de Mecánica de Fluidos</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>Conceptos Clave</h3>
+                <ul>
+                    <li><b>Presión Hidrostática:</b> p = ρgh</li>
+                    <li><b>Número de Reynolds:</b> Re = VD/ν</li>
+                    <li><b>Ecuación de Bernoulli:</b> p/ρg + V²/2g + z = cte</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Tu Progreso</h3>
+                <div class="progress-stats">
+                    <div class="stat">
+                        <p class="number">8</p>
+                        <p class="label">Preguntas Respondidas</p>
+                    </div>
+                    <div class="stat">
+                        <p class="number">6</p>
+                        <p class="label">Respuestas Correctas</p>
+                    </div>
+                    <div class="stat">
+                        <p class="number">75%</p>
+                        <p class="label">Precisión</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Comenzar Cuestionario</h3>
+                <p>Responde todas las preguntas del laboratorio virtual.</p>
+                <a href="/exercises" class="btn-primary">Ir a Preguntas</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

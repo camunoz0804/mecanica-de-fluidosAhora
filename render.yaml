@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: mecanica-de-fluidos
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python app.py"
+    envVars:
+      - key: SECRET_KEY
+        value: supersecretkey
+      - key: FLASK_ENV
+        value: production
